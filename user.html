@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Authenticator</title>
+  </head>
+  <body class="flex flex-col items-center justify-center min-h-screen bg-gray-100 relative md:mx-15 p-5">
+
+    <!-- Back button -->
+    <a href="index.html"><button class="p-3 absolute top-5 left-5 bg-white border-gray-400 border text-base md:-mx-15 text-blue-700">Back to Home</button></a>
+
+    <div class="flex flex-col gap-5 md:gap-8 text-center border border-gray-400 p-4 w-full m-5">
+      <h1 class="text-3xl md:text-4xl font-bold">All User Information on <span class="text-blue-700">Authenticator</span></h1>
+    <div class="overflow-x-auto whitespace scroll-smooth">
+        <table id="tableBody" class="border-2 border-gray-400 px-5 md:px-0 min-w-max text-center">
+          
+        </table>
+    </div>
+    </div>
+
+    <script src="user.js"></script>
+  </body>
+</html>
